@@ -1,0 +1,38 @@
+{
+  "selected_model": "ExtraTrees",
+  "metrics": {
+    "mae": 0.3345349848250436,
+    "rmse": 0.6833149775411644,
+    "r2": 0.9116291755778547,
+    "daylight_mae": 0.3886218195575652,
+    "test_rows": 3042.0,
+    "underperformance_alerts": 21.0,
+    "telemetry_anomalies": 67.0
+  },
+  "underperformance_threshold_source_units": 2.661712173148143,
+  "features": [
+    "ac_power_now",
+    "dc_power_now",
+    "inverter_temp_now",
+    "dc_voltage_now",
+    "ac_voltage_now",
+    "dc_current_now",
+    "ac_current_now",
+    "frequency_now",
+    "ac_power_lag_1",
+    "ac_power_lag_4",
+    "dc_power_lag_1",
+    "dc_power_lag_4",
+    "hour_sin",
+    "hour_cos",
+    "year_day_sin",
+    "year_day_cos"
+  ],
+  "chronological_splits": {
+    "train_end": "2015-07-01T23:40:12",
+    "calibration_start": "2015-07-01T23:55:13",
+    "calibration_end": "2015-08-31T18:05:44",
+    "test_start": "2015-08-31T18:20:44",
+    "test_end": "2016-02-12T01:36:20"
+  }
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "SolarGuard AI: PV Forecasting and Performance-Anomaly Review"
+authors:
+  - family-names: Saad
+    given-names: Wijdan
+version: 1.0.0
+date-released: 2026-12-01
+abstract: >-
+  A reproducible portfolio project for short-horizon photovoltaic inverter
+  forecasting and review-oriented anomaly flags using a licensed public PVDAQ sample.
+repository-code: "https://github.com/engwjdan/SolarGuard-AI"
